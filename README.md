@@ -31,9 +31,6 @@ services:
       - "27016:27016/udp"
     volumes:
       - data:/home/steam/Unturned
-    # Docker 29.4.2 SteamCMD workaround:
-    # security_opt:
-    #   - seccomp=./steamcmd-seccomp.json
 
 volumes:
   data:
