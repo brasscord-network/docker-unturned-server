@@ -65,6 +65,10 @@ ghcr.io/brasscord-network/docker-unturned-server:vanilla
 - Extra container command arguments are appended directly to the Unturned launch command.
 - The server is launched through Unturned's `ServerHelper.sh`, with logs sent to container stdout.
 
+## Ports
+
+The image exposes 4 ports by default: 27015/tcp, 27016/tcp, 27015/udp, and 27016/udp. You can find more information about the port configuration and forwarding at the [Smartly Dressed Documentation](https://docs.smartlydressedgames.com/en/latest/servers/port-forwarding.html#doc-servers-port-forward).
+
 ## Supported Configuration
 
 | Variable | Default | Description |
